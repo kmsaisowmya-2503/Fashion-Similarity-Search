@@ -1,0 +1,7 @@
+streamlit
+torch
+torchvision
+faiss-cpu
+Pillow
+transformers
+numpy
